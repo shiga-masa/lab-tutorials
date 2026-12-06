@@ -12,4 +12,8 @@
 *.pdf   binary
 *.docx  binary
 *.pptx  binary
+*.xlsx  binary
+
+# Data-logger CSV for the Excel course: Shift_JIS with CRLF, kept byte-for-byte
+excel/**/*.csv  binary
 *.svg   binary
